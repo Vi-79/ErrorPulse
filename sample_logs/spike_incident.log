@@ -1,0 +1,25 @@
+﻿2026-12-24 14:00:00 INFO Worker pool active
+2026-12-24 14:00:30 ERROR 502 Bad gateway on 10.5.0.1
+2026-12-24 14:05:10 INFO Routine sweep complete
+2026-12-24 14:05:40 ERROR 502 Bad gateway on 10.5.0.1
+2026-12-24 14:10:05 INFO Routine sweep complete
+2026-12-24 14:10:50 ERROR 502 Bad gateway on 10.5.0.1
+2026-12-24 14:15:12 INFO Routine sweep complete
+2026-12-24 14:15:45 ERROR 502 Bad gateway on 10.5.0.1
+2026-12-24 14:20:01 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:10 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:15 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:20 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:25 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:30 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:35 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:40 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:45 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:50 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:20:55 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:21:05 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:21:15 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:21:25 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:21:35 ERROR 503 Gateway timeout on 10.5.0.2
+2026-12-24 14:25:10 INFO Incident mitigation started
+2026-12-24 14:25:40 ERROR 502 Bad gateway on 10.5.0.1

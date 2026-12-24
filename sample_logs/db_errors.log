@@ -1,0 +1,10 @@
+﻿2026-12-24 11:00:01 INFO API gateway ready
+2026-12-24 11:01:15 ERROR SQL deadlock on 10.0.1.12:5432 for tx 9001
+2026-12-24 11:02:20 ERROR SQL deadlock on 10.0.1.13:5432 for tx 9002
+2026-12-24 11:05:08 ERROR Postgres connection pool exhausted on replica 2
+2026-12-24 11:06:40 WARN Query timeout after 3000ms on /orders
+2026-12-24 11:10:12 ERROR SQL deadlock on 10.0.1.12:5432 for tx 9009
+2026-12-24 11:11:00 ERROR Database schema lock wait exceeded
+2026-12-24 11:15:30 INFO Connection pool recovered
+2026-12-24 11:16:10 ERROR Postgres connection pool exhausted on replica 1
+2026-12-24 11:20:05 ERROR SQL deadlock on 10.0.1.14:5432 for tx 9015

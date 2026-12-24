@@ -1,0 +1,12 @@
+﻿.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.vscode/*
+!.vscode/settings.json
+Thumbs.db
+.DS_Store

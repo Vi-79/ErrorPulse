@@ -1,0 +1,10 @@
+﻿2026-12-24 09:00:05 INFO Server started on port 8080
+2026-12-24 09:01:12 DEBUG Cache warmup completed in 120ms
+2026-12-24 09:02:40 INFO Healthcheck OK from 10.0.0.5
+2026-12-24 09:05:10 WARNING Response latency 480ms on /feed
+2026-12-24 09:06:33 INFO User session refreshed for user 104
+2026-12-24 09:10:01 DEBUG Heartbeat ack received
+2026-12-24 09:12:19 INFO Background job finished
+2026-12-24 09:15:44 INFO Healthcheck OK from 10.0.0.5
+2026-12-24 09:18:02 WARNING Queue depth reached 65%
+2026-12-24 09:20:55 INFO Metrics flushed

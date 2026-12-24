@@ -1,0 +1,10 @@
+﻿2026-12-24 12:00:00 INFO Auth service initialized
+2026-12-24 12:01:10 [ERR] Invalid token for user 512
+2026-12-24 12:02:30 ERROR 503 Gateway timeout upstream 10.2.0.9:8081
+2026-12-24 12:04:00 WARNING Retrying webhook delivery
+2026-12-24 12:05:15 ERROR Stripe charge declined for invoice 771
+2026-12-24 12:06:45 CORRUPT_LINE_WITHOUT_TIMESTAMP_OR_LEVEL
+2026-12-24 12:10:22 ERROR Forbidden access to /admin by user 889
+2026-12-24 12:12:05 ERROR Connection refused by socket 10.2.0.4:443
+2026-12-24 12:15:00 DEBUG Token cache pruned
+2026-12-24 12:16:30 ERROR Payment transaction failed for order 309
